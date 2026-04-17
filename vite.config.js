@@ -16,12 +16,12 @@ export default defineConfig({
         display: 'standalone', // Faz o app abrir em tela cheia, sem a barra de URL do navegador
         icons: [
           {
-            src: 'icon-192.png',
+            src: 'icon-192.jpg',
             sizes: '192x192',
             type: 'image/png'
           },
           {
-            src: 'icon-512.png',
+            src: 'icon-512.jpg',
             sizes: '512x512',
             type: 'image/png'
           }
